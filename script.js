@@ -45,5 +45,4 @@ document.addEventListener('DOMContentLoaded', ()=>{
     elem = document.getElementById('progress-bar');
     console.log("Doc Loaded");
     setInterval(updateTimer, 1000);
-
 });
