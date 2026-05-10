@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Counter</title>
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
   </head>
 
   <body>
@@ -14,25 +14,25 @@
         <h1>Timer</h1>
         <div class="timer-container">
           <div>
-            <span id="days">00</span>
-            Days
+            <span id="hrs">00</span>
+            Hour
           </div>
           <div>
-            <span id="hours">00</span>
-            Hrs
+            <span id="mins">00</span>
+            Min
           </div>
           <div>
-            <span id="minutes">00</span>
-            Mins
-          </div>
-          <div>
-            <span id="seconds">00</span>
+            <span id="secs">00</span>
             Sec
+          </div>
+          <div>
+            <span id="msecs">00</span>
+            MliSec
           </div>
         </div>
         <h3>Progess</h3>
-        <div class="progress-container">
-          <div id="progress-bar"></div>
+        <div class="timer-progress-container">
+          <div id="timer-progress-bar"></div>
         </div>
       </div>
       <div class="main-container">

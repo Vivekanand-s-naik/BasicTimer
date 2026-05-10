@@ -68,6 +68,29 @@ h3{
     color: aliceblue;
     padding: 1rem;
 }
+
+.timer-progress-container{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 90%;
+    height: 10px;
+    margin: 0 auto;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.timer-progress-container #timer-progress-bar {
+    background-color: blue;
+    height: 100%;
+    width: 0%;
+    transition: width 5s ease-in;
+    border-radius: 15px;
+}
+
+.timer-progress-container:hover #timer-progress-bar{
+    width: 100%;
+}
+
 .progress-container{
     background-color: rgb(255, 255, 255);
     border-radius: 15px;
@@ -92,9 +115,10 @@ h3{
 
 /*Custom settings*/
 .control-container{
-    margin-top: 3rem;
+    margin-top: 5rem;
     display: flex;
     width: 50%;
+    height: 1.5rem;
     justify-content: space-between;
     background-color: blueviolet;
     border-radius: 10px;
